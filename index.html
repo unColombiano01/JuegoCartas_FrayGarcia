@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solitario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>- S O L I T A R I O -</h1>
+  <div id="controls">
+    <button id="btn-new">Nueva Partida</button>
+    <button id="btn-undo" disabled>Deshacer</button>
+  </div>
+  <div id="status">Cargando baraja...</div>
+</header>
+
+<div id="game">
+  <div id="top-row">
+    <div class="slot" id="stock-slot"><span class="suit-icon">🂠</span></div>
+    <div class="slot" id="waste-slot"></div>
+    <div id="spacer"></div>
+    <div id="foundations">
+      <div class="slot foundation" id="f0"><span class="suit-icon">♠</span></div>
+      <div class="slot foundation" id="f1"><span class="suit-icon">♥</span></div>
+      <div class="slot foundation" id="f2"><span class="suit-icon">♦</span></div>
+      <div class="slot foundation" id="f3"><span class="suit-icon">♣</span></div>
+    </div>
+  </div>
+  <div id="tableau">
+    <div class="column" id="col0"></div>
+    <div class="column" id="col1"></div>
+    <div class="column" id="col2"></div>
+    <div class="column" id="col3"></div>
+    <div class="column" id="col4"></div>
+    <div class="column" id="col5"></div>
+    <div class="column" id="col6"></div>
+  </div>
+</div>
+
+<div id="win-overlay">
+  <h2>¡ Ganaste !</h2>
+  <button onclick="newGame()">Jugar de Nuevo</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
